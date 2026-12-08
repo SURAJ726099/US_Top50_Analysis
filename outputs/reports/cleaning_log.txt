@@ -1,0 +1,12 @@
+[LOAD] raw shape = (27800, 10)
+[DATE] converted to datetime using format %d-%m-%Y (0 parse errors)
+[RANK] all positions are within 1-50 -> PASS
+[DUP ] 01-03-2025 had 100 rows (2 snapshots). Kept first 50, moved 50 rows to flagged file. shape now = (27750, 10)
+[ARTIST] artist_std created; 278 rows changed (Kali->Kaliii, 'Kanye West & Ty Dolla $ign' -> '¥$ & Kanye West & Ty Dolla $ign', Charli xcx -> Charli XCX)
+[ARTIST] primary_artist created: 242 unique (artist_std had 294 unique strings)
+[SONG] song_id (song | primary_artist) created: 947 unique songs
+[POP ] popularity==0 rows -> NaN in popularity_clean: 189 rows (raw 'popularity' preserved)
+[DUR ] duration_min = duration_ms / 60000
+[CHECK] no duplicate (date, song_id); no duplicate (date, position); every date has exactly 50 rows; no unexpected NaN -> PASS
+[DATES] 4 calendar dates have no snapshot: 14-03-2025, 25-03-2025, 11-07-2025, 13-08-2025 (not filled)
+[SAVE] cleaned shape = (27750, 15)

@@ -1,0 +1,14 @@
+KPI,Value
+Days on Chart (mean per song),29.303062302006335
+Days on Chart (median per song),7.0
+Days on Chart (maximum),536.0
+Average Rank (median of songs' average rank),29.923076923076923
+"Rank Volatility Index (median, songs >= 7 days)",10.061706639321084
+Popularity Score - overall mean,88.26015021225645
+Popularity Score - first 30 snapshots (daily mean),89.49199999999999
+Popularity Score - last 30 snapshots (daily mean),86.14133333333331
+Artist Dominance Index - top artist (Taylor Swift) %,7.261261261261262
+Artist Dominance Index - top 5 artists combined %,26.717117117117116
+Artist Dominance Index - top 10 artists combined %,39.94954954954955
+Explicit Content Share - % of chart slots,47.93873873873874
+Explicit Content Share - % of songs,52.48152059134108
